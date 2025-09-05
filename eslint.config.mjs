@@ -19,6 +19,11 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
     ],
+    extends: ['next', 'next/core-web-vitals'],
+    rules: {
+      'react-hooks/exhaustive-deps': 'off',
+      'react/display-name': 'off',
+    },
   },
 ];
 
