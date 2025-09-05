@@ -16,7 +16,7 @@ export default function DashboardPage() {
     } else {
       setUser(JSON.parse(stored))
     }
-  }, [router])
+  }, [])
 
   const logout = () => {
     localStorage.clear()
