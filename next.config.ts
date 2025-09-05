@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  // experimental: { appDir: true },
   webpack(config: Configuration) {
     return config
   },

@@ -7,20 +7,20 @@ import { Button } from '@/components/ui/Button'
 
 export default function DashboardPage() {
   const [user, setUser] = useState<{ name: string } | null>(null)
-  const router = useRouter()
+  const { push } = useRouter()
 
   useEffect(() => {
     const stored = localStorage.getItem('user')
     if (!stored) {
-      router.push('/login')
+      push('/login')
     } else {
       setUser(JSON.parse(stored))
     }
-  }, [router])
+  }, [push])
 
   const logout = () => {
     localStorage.clear()
-    router.push('/login')
+    push('/login')
   }
 
   if (!user) return null
