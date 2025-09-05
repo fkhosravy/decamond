@@ -1,4 +1,5 @@
 'use client'
+export const dynamic = 'force-dynamic'
 
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -15,7 +16,7 @@ export default function DashboardPage() {
     } else {
       setUser(JSON.parse(stored))
     }
-  }, [])
+  }, [router])
 
   const logout = () => {
     localStorage.clear()

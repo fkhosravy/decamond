@@ -26,3 +26,5 @@ export const Input = forwardRef(function Input(
     />
   )
 })
+
+Input.displayName = 'Input'
