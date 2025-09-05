@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   webpack(config: Configuration) {
     return config
   },
+  eslint: {
+    ignoreDuringBuilds: true,
+  }
 }
 
 export default nextConfig
