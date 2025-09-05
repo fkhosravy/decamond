@@ -7,7 +7,7 @@ interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
   error?: boolean
 }
 
-export const Input = forwardRef(function Input(
+const Input = forwardRef(function Input(
   { className, error = false, ...props }: InputProps,
   ref: ForwardedRef<HTMLInputElement>
 ) {
@@ -28,3 +28,4 @@ export const Input = forwardRef(function Input(
 })
 
 Input.displayName = 'Input'
+export { Input }
